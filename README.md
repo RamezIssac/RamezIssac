@@ -1,8 +1,8 @@
 ### Hi, I'm Ramez
 
-Principal Engineer at [zetcom](https://github.com/zetcomag), based in Hannover, Germany.
-Before that I was a Team Lead at [KUWAITNET](https://github.com/KUWAITNET).
-I build open-source tools for Django: reporting, ERP building blocks and admin APIs.
+Principal Engineer at [zetcom](https://www.zetcom.com/), based in Hannover, Germany.
+Before that I was a Team Lead at [KUWAITNET](https://kuwaitnet.com/).
+I design and build solutions, tools and frameworks. Many of them are shared here, like Django ERP Framework, Slick Reporting and the Admin API MCP.
 
 #### Open source
 
